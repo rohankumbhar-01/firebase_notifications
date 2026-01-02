@@ -1,0 +1,77 @@
+{
+    "actions": [],
+    "allow_rename": 1,
+    "creation": "2026-01-02 14:30:00",
+    "doctype": "DocType",
+    "editable_grid": 1,
+    "engine": "InnoDB",
+    "field_order": [
+        "user",
+        "device_type",
+        "fcm_token",
+        "enabled",
+        "last_active"
+    ],
+    "fields": [
+        {
+            "fieldname": "user",
+            "fieldtype": "Link",
+            "in_list_view": 1,
+            "label": "User",
+            "options": "User",
+            "reqd": 1
+        },
+        {
+            "fieldname": "device_type",
+            "fieldtype": "Select",
+            "in_list_view": 1,
+            "label": "Device Type",
+            "options": "Web\nAndroid\niOS",
+            "reqd": 1
+        },
+        {
+            "fieldname": "fcm_token",
+            "fieldtype": "Small Text",
+            "in_list_view": 1,
+            "label": "FCM Token",
+            "reqd": 1,
+            "unique": 1
+        },
+        {
+            "default": "1",
+            "fieldname": "enabled",
+            "fieldtype": "Check",
+            "label": "Enabled"
+        },
+        {
+            "fieldname": "last_active",
+            "fieldtype": "Datetime",
+            "label": "Last Active",
+            "read_only": 1
+        }
+    ],
+    "index_pages": [],
+    "links": [],
+    "modified": "2026-01-02 14:30:00",
+    "modified_by": "Administrator",
+    "module": "Firebase Notifications",
+    "name": "FCM Device Token",
+    "owner": "Administrator",
+    "permissions": [
+        {
+            "create": 1,
+            "delete": 1,
+            "email": 1,
+            "export": 1,
+            "print": 1,
+            "read": 1,
+            "report": 1,
+            "role": "System Manager",
+            "share": 1,
+            "write": 1
+        }
+    ],
+    "sort_field": "modified",
+    "sort_order": "DESC",
+    "states": []
+}

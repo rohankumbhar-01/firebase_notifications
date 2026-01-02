@@ -1,0 +1,104 @@
+{
+    "actions": [],
+    "allow_rename": 1,
+    "creation": "2026-01-02 14:35:00",
+    "doctype": "DocType",
+    "editable_grid": 1,
+    "engine": "InnoDB",
+    "field_order": [
+        "fb_config_section",
+        "api_key",
+        "auth_domain",
+        "project_id",
+        "storage_bucket",
+        "messaging_sender_id",
+        "app_id",
+        "measurement_id",
+        "vapid_key",
+        "sdk_section",
+        "service_account_json"
+    ],
+    "fields": [
+        {
+            "fieldname": "fb_config_section",
+            "fieldtype": "Section Break",
+            "label": "Firebase Client Config"
+        },
+        {
+            "fieldname": "api_key",
+            "fieldtype": "Data",
+            "label": "API Key"
+        },
+        {
+            "fieldname": "auth_domain",
+            "fieldtype": "Data",
+            "label": "Auth Domain"
+        },
+        {
+            "fieldname": "project_id",
+            "fieldtype": "Data",
+            "label": "Project ID"
+        },
+        {
+            "fieldname": "storage_bucket",
+            "fieldtype": "Data",
+            "label": "Storage Bucket"
+        },
+        {
+            "fieldname": "messaging_sender_id",
+            "fieldtype": "Data",
+            "label": "Messaging Sender ID"
+        },
+        {
+            "fieldname": "app_id",
+            "fieldtype": "Data",
+            "label": "App ID"
+        },
+        {
+            "fieldname": "measurement_id",
+            "fieldtype": "Data",
+            "label": "Measurement ID"
+        },
+        {
+            "fieldname": "vapid_key",
+            "fieldtype": "Data",
+            "label": "VAPID Key"
+        },
+        {
+            "fieldname": "sdk_section",
+            "fieldtype": "Section Break",
+            "label": "Admin SDK Setup"
+        },
+        {
+            "description": "Paste the content of your service account JSON file here. It will be used for sending notifications from the backend.",
+            "fieldname": "service_account_json",
+            "fieldtype": "Password",
+            "label": "Service Account JSON"
+        }
+    ],
+    "index_pages": [],
+    "issingle": 1,
+    "links": [],
+    "modified": "2026-01-02 14:35:00",
+    "modified_by": "Administrator",
+    "module": "Firebase Notifications",
+    "name": "FCM Settings",
+    "owner": "Administrator",
+    "permissions": [
+        {
+            "create": 1,
+            "delete": 1,
+            "email": 1,
+            "export": 1,
+            "print": 1,
+            "read": 1,
+            "report": 1,
+            "role": "System Manager",
+            "share": 1,
+            "write": 1
+        }
+    ],
+    "sort_field": "modified",
+    "sort_order": "DESC",
+    "states": []
+}
