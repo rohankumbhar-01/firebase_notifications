@@ -108,6 +108,15 @@ def send_push_notification(users=None, title=None, body=None, data=None, topic=N
 		elif isinstance(users, str):
 			users = [users]
 		
+		# Get all active tokens for these users
+		tokens = frappe.get_all("FCM Device Token", 
+			filters={"user": ["in", users], "enabled": 1}, 
+			fields=["name", "fcm_token", "user"]
+		)
+		
+		if not tokens:
+			return {"status": "success", "message": "No active tokens found for specified users"}
+		
 		# Send individual messages
 		for t in tokens:
 			message = messaging.Message(
